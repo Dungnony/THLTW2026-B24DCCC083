@@ -42,7 +42,12 @@
 		icon: 'OrderedListOutlined',
 		component: './TodoList',
 	},
-
+	{
+		path: 'Bai1',
+		name: 'Bai1',
+		icon: 'OrderedListOutlined',
+		component: './Bai1',
+	},
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',
