@@ -18,17 +18,16 @@ const ProductListPage = () => {
     { id: 5, name: 'MacBook Air M3', price: 28000000, quantity: 8 },
   ]);
   const [searchValue, setSearchValue] = useState('');
-  const [filteredProducts, setFilteredProducts] = useState<Product[]>(products); // Biến này lưu kết quả tìm kiếm
+  const [filteredProducts, setFilteredProducts] = useState<Product[]>(products);
   const [isModalVisible, setIsModalVisible] = useState(false);
   const [editingProduct, setEditingProduct] = useState<Product | null>(null);
 
-  // Cập nhật filteredProducts mỗi khi searchValue thay đổi
   useEffect(() => {
     const filtered = products.filter((product) =>
       product.name.toLowerCase().includes(searchValue.toLowerCase())
     );
-    setFilteredProducts(filtered); // Lưu lại kết quả tìm kiếm vào filteredProducts
-  }, [searchValue, products]); // Chạy lại khi searchValue hoặc products thay đổi
+    setFilteredProducts(filtered); 
+  }, [searchValue, products]); 
 
   const columns = [
     {

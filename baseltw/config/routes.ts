@@ -48,6 +48,18 @@
 		icon: 'OrderedListOutlined',
 		component: './Bai1',
 	},
+	{
+		path: 'donhang',
+		name: 'Donhang',
+		icon: 'OrderedListOutlined',
+		component: './quanlydonhang',
+	},
+	{
+		path: 'sanpham',
+		name: 'Sanpham',
+		icon: 'OrderedListOutlined',
+		component: './quanlysanpham',
+	},
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',
