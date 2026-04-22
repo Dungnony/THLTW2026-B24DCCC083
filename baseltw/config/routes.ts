@@ -129,16 +129,12 @@
 	// 	component: './TH06/Admin',
 	// },
 	{
-		path: '/ktgk',
-		name: 'KTGK',
+		path: '/th07',
+		name: 'TH07',
 		icon: 'OrderedListOutlined',
-		exact: true,
-		component: './KTGK',
+		component: './TH07',
 	},
-	{
-		path: '/KTGK',
-		redirect: '/ktgk',
-	},
+	
 	{
 		path: '/notification',
 		routes: [

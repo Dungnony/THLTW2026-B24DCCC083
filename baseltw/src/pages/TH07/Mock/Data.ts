@@ -1,0 +1,130 @@
+export const initialTags = [
+  { id: 1, name: 'React', count: 4 },
+  { id: 2, name: 'Ant Design', count: 2 },
+  { id: 3, name: 'JavaScript', count: 3 },
+  { id: 4, name: 'Career', count: 3 },
+  { id: 5, name: 'Productivity', count: 2 },
+];
+
+export const initialPosts = [
+  {
+    id: 1,
+    title: 'Từ đồ án trượt deadline đến thói quen làm việc đúng hạn',
+    slug: 'tu-do-an-truot-deadline-den-thoi-quen-lam-viec-dung-han',
+    summary: 'Một lần trễ deadline khiến mình thay đổi cách lập kế hoạch và chia nhỏ công việc mỗi ngày.',
+    content:
+      'Năm 3 đại học, mình từng trễ deadline đồ án 2 ngày vì gom việc vào cuối tuần. Sau lần đó, mình bắt đầu chia task theo ngày, đặt mốc nhỏ cho từng phần giao diện và API.\n\nBài học lớn nhất là: hoàn thành 80% sớm còn tốt hơn cố hoàn hảo rồi trễ hạn.\n\nHiện tại, mình dùng checklist mỗi sáng và luôn chừa 1 ngày buffer trước khi nộp.',
+    imageUrl: 'https://picsum.photos/seed/real-story-1/400/200',
+    author: 'Tiến Dũng',
+    createdAt: '2026-04-08',
+    views: 124,
+    tags: ['Career', 'Productivity'],
+    status: 'Published',
+  },
+  {
+    id: 2,
+    title: 'Lần đầu đi thực tập: 3 ngày chỉ để đọc code cũ',
+    slug: 'lan-dau-di-thuc-tap-3-ngay-chi-de-doc-code-cu',
+    summary: 'Không ai giao task mới ngay ngày đầu. Việc đầu tiên là hiểu hệ thống và cách team đang làm việc.',
+    content:
+      'Tuần đầu thực tập, mình nghĩ sẽ được giao tính năng ngay. Nhưng mentor yêu cầu đọc codebase cũ và ghi chú lại luồng xử lý.\n\n3 ngày đầu khá áp lực, nhưng nhờ đó mình hiểu naming convention, cách tách service và chuẩn commit của team.\n\nKhi nhận task thật, mình làm nhanh hơn nhiều vì đã nắm được bối cảnh.',
+    imageUrl: 'https://picsum.photos/seed/real-story-2/400/200',
+    author: 'Tiến Dũng',
+    createdAt: '2026-04-10',
+    views: 98,
+    tags: ['Career', 'JavaScript'],
+    status: 'Published',
+  },
+  {
+    id: 3,
+    title: 'Refactor một form React 700 dòng trong 2 buổi tối',
+    slug: 'refactor-mot-form-react-700-dong-trong-2-buoi-toi',
+    summary: 'Tách component và chuẩn hóa state giúp form dễ đọc, dễ test, giảm bug rõ rệt.',
+    content:
+      'Form cũ có quá nhiều điều kiện và state nằm cùng một file. Mình chia thành 4 component con, tách phần validate ra helper riêng, và dùng tên biến nhất quán.\n\nKết quả: số dòng giảm gần 30%, bug validate giảm rõ rệt và teammate review nhanh hơn.',
+    imageUrl: 'https://picsum.photos/seed/real-story-3/400/200',
+    author: 'Tiến Dũng',
+    createdAt: '2026-04-12',
+    views: 156,
+    tags: ['React', 'JavaScript'],
+    status: 'Published',
+  },
+  {
+    id: 4,
+    title: 'Tối ưu bảng dữ liệu Ant Design khi render chậm',
+    slug: 'toi-uu-bang-du-lieu-ant-design-khi-render-cham',
+    summary: 'Chỉ cần memo hóa cột, tránh tạo hàm inline và phân trang đúng chỗ, tốc độ đã cải thiện đáng kể.',
+    content:
+      'Mình gặp tình trạng lag khi bảng hiển thị hơn 500 dòng. Sau khi kiểm tra, nguyên nhân là columns và callback bị tạo lại liên tục.\n\nGiải pháp là useMemo cho columns, useCallback cho action, và tránh render nội dung nặng trong mỗi cell.\n\nThời gian tương tác giảm từ cảm giác giật xuống mượt hơn rõ ràng.',
+    imageUrl: 'https://picsum.photos/seed/real-story-4/400/200',
+    author: 'Tiến Dũng',
+    createdAt: '2026-04-14',
+    views: 132,
+    tags: ['Ant Design', 'React'],
+    status: 'Published',
+  },
+  {
+    id: 5,
+    title: 'Một lỗi nhỏ ở slug làm hỏng cả link bài viết',
+    slug: 'mot-loi-nho-o-slug-lam-hong-ca-link-bai-viet',
+    summary: 'Bài học về việc đồng bộ dữ liệu khi sửa tiêu đề và slug trong trang quản trị.',
+    content:
+      'Có lần mình sửa title bài viết nhưng quên cập nhật slug, khiến trang chi tiết không tìm thấy dữ liệu.\n\nTừ đó, mình thêm rule: khi đổi title thì gợi ý lại slug, đồng thời kiểm tra trùng trước khi lưu.\n\nNhững validation nhỏ này giúp tránh lỗi người dùng gặp trực tiếp.',
+    imageUrl: 'https://picsum.photos/seed/real-story-5/400/200',
+    author: 'Tiến Dũng',
+    createdAt: '2026-04-16',
+    views: 87,
+    tags: ['React', 'Productivity'],
+    status: 'Published',
+  },
+  {
+    id: 6,
+    title: 'Bài học giao tiếp sau một lần review bị yêu cầu làm lại',
+    slug: 'bai-hoc-giao-tiep-sau-mot-lan-review-bi-yeu-cau-lam-lai',
+    summary: 'Không phải code sai, mà do thiếu trao đổi trước khi làm khiến hướng đi không khớp kỳ vọng.',
+    content:
+      'Mình từng làm xong gần hết task rồi mới biết hướng UI khác mong muốn của PM. Lúc đó phải làm lại khá nhiều.\n\nSau việc đó, mình luôn gửi bản nháp sớm, chốt yêu cầu bằng checklist ngắn và xác nhận lại trước khi code sâu.\n\nThời gian sửa giảm đi rất nhiều.',
+    imageUrl: 'https://picsum.photos/seed/real-story-6/400/200',
+    author: 'Tiến Dũng',
+    createdAt: '2026-04-18',
+    views: 111,
+    tags: ['Career', 'Ant Design'],
+    status: 'Published',
+  },
+  {
+    id: 7,
+    title: 'Bản nháp ý tưởng cho series học JavaScript căn bản',
+    slug: 'ban-nhap-y-tuong-cho-series-hoc-javascript-can-ban',
+    summary: 'Đang lên kế hoạch nội dung theo từng tuần cho người mới bắt đầu học JavaScript.',
+    content:
+      'Đây là bản nháp kế hoạch 4 tuần gồm biến, hàm, mảng, object, DOM và fetch API.\n\nMình đang thử cách giải thích bằng ví dụ đời thường để bạn mới dễ hiểu hơn trước khi đi sâu vào kỹ thuật.',
+    imageUrl: 'https://picsum.photos/seed/real-story-7/400/200',
+    author: 'Tiến Dũng',
+    createdAt: '2026-04-20',
+    views: 42,
+    tags: ['JavaScript'],
+    status: 'Draft',
+  },
+  {
+    id: 8,
+    title: 'Nhật ký một ngày sửa bug trước giờ demo',
+    slug: 'nhat-ky-mot-ngay-sua-bug-truoc-gio-demo',
+    summary: 'Khi áp lực tăng cao, quy trình debug theo bước giúp mình giữ bình tĩnh và xử lý gọn vấn đề.',
+    content:
+      'Sáng nhận tin lỗi hiển thị sai dữ liệu ngay trước giờ demo. Mình làm theo thứ tự: tái hiện lỗi, khoanh vùng API, kiểm tra mapping dữ liệu và viết test nhanh cho tình huống lỗi.\n\nĐến trưa, bug được xử lý và nhóm vẫn demo đúng kế hoạch.\n\nKỷ luật quy trình quan trọng hơn việc đoán mò.',
+    imageUrl: 'https://picsum.photos/seed/real-story-8/400/200',
+    author: 'Tiến Dũng',
+    createdAt: '2026-04-21',
+    views: 140,
+    tags: ['JavaScript', 'Productivity'],
+    status: 'Published',
+  },
+];
+
+export const authorInfo = {
+  name: 'Nguyễn Tiến Dũng',
+  avatar: 'https://wallpapercave.com/wp/wp15053565.webp',
+  bio: 'Coder bị suy.',
+  skills: ['React', 'Ant Design', 'UmiJS', 'Cybersecurity Basics'],
+  social: { github: '#', linkedin: '#' }
+};
