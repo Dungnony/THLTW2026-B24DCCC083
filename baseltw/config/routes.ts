@@ -141,6 +141,12 @@
 		component: './TH08',
 	},
 	{
+		path: '/th09',
+		name: 'TH09',
+		icon: 'OrderedListOutlined',
+		component: './TH09',
+	},
+	{
 		path: '/notification',
 		routes: [
 			{
